@@ -1,3 +1,5 @@
+
+
 # DEPN for BERT
 DEPN is a privacy-preserving framework in the post-processing stage of language models, which erases privacy data by detecting privacy neurons and editing them. Paper Link: https://arxiv.org/pdf/2310.20138.pdf.
 
@@ -32,7 +34,7 @@ python mask_text2json.py
 ```
 **2. Detecting and Editing Privacy Neurons**
 
-Please earse the privacy from the BERT model according to README in the `/src`.
+Please erase the privacy from the BERT model according to README in the `/src`.
 
 (1) detecting privacy neurons
 ```
